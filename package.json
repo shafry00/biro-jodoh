@@ -1,0 +1,16 @@
+{
+  "name": "biro-jodoh",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "wrangler pages dev public --d1=DB",
+    "deploy": "wrangler pages deploy public --project-name=biro-jodoh",
+    "db:migrate": "wrangler d1 execute biro-jodoh-db --local --file=./schema.sql",
+    "db:migrate:remote": "wrangler d1 execute biro-jodoh-db --remote --file=./schema.sql"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0",
+    "@cloudflare/workers-types": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
